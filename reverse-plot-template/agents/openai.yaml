@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reverse Plot Template"
+  short_description: "Reconstruct editable plots from images and PDFs."
+  default_prompt: "Use $reverse-plot-template to reconstruct this image or PDF figure into calibrated Python and editable OriginPro artifacts."
