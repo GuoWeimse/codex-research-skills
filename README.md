@@ -104,11 +104,22 @@ The full three-library archival workflow additionally expects the companion
 Codex, Obsidian, and Zotero skills and integrations named in
 [`grandma100-las-ultimate/SKILL.md`](grandma100-las-ultimate/SKILL.md).
 
+## References
+
+Facts-only reference notes that support the skills but are not skill workflows
+themselves.
+
+| Document | Purpose |
+| --- | --- |
+| [Veusz Version Reference](references/veusz.md) | Current Veusz release, license, Python/Qt dependency matrix, and install methods. |
+
 ## Repository Structure
 
 ```text
 codex-research-skills/
 |-- README.md
+|-- references/
+|   `-- veusz.md
 |-- reverse-plot-template/
 |   |-- SKILL.md
 |   |-- agents/
