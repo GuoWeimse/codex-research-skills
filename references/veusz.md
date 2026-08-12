@@ -85,6 +85,11 @@ From PyPI:
 python -m pip install veusz
 ```
 
+PyPI ships **source distributions only** — 4.2.1 has no binary wheels for any
+platform. A `pip install` therefore compiles the C++ extensions locally and
+needs a full Qt6 + SIP + PyQt6 build environment. On Windows and macOS, prefer
+the official binaries or conda-forge instead.
+
 From conda-forge:
 
 ```bash
